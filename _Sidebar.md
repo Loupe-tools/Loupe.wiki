@@ -2,6 +2,7 @@
 
 **[Features](https://github.com/Loupe-tools/Loupe/wiki#features)**
 
+- [Glossary](https://github.com/Loupe-tools/Loupe/wiki/Glossary)
 - [Supported formats](https://github.com/Loupe-tools/Loupe/wiki/Supported-formats)
 - [Cross-cutting analysis](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis)
 - [IOC extraction](https://github.com/Loupe-tools/Loupe/wiki/IOC-extraction)
@@ -50,4 +51,5 @@
 - [IOC conventions](https://github.com/Loupe-tools/Loupe/wiki/IOC-conventions)
 - [Footguns & tripwires](https://github.com/Loupe-tools/Loupe/wiki/Footguns-and-tripwires)
 - [Persistence keys](https://github.com/Loupe-tools/Loupe/wiki/Persistence-keys)
+- [Writing docs](https://github.com/Loupe-tools/Loupe/wiki/Writing-docs)
 - [Adding things](https://github.com/Loupe-tools/Loupe/wiki/Adding-things)

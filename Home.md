@@ -4,6 +4,7 @@ Loupe's reference, one page per topic. [Loupe](https://github.com/Loupe-tools/Lo
 
 What Loupe shows you, one format at a time.
 
+- [Glossary](https://github.com/Loupe-tools/Loupe/wiki/Glossary): The words this wiki uses, each in one sentence.
 - [Supported formats](https://github.com/Loupe-tools/Loupe/wiki/Supported-formats): Every kind of file Loupe opens, by category, with its extensions.
 - [Cross-cutting analysis](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis): The verdict and what drives it, files inside files, damaged files, YARA, hashes, and the deobfuscation of encoded and scripted content.
 - [IOC extraction](https://github.com/Loupe-tools/Loupe/wiki/IOC-extraction): The indicators Loupe pulls out (URLs, addresses, hashes, paths, secrets), PowerShell and cmd.exe deobfuscation, and the pivots built from them.
@@ -56,4 +57,5 @@ Building, testing and the contracts the code keeps.
 - [IOC conventions](https://github.com/Loupe-tools/Loupe/wiki/IOC-conventions): The IOC entry shape, `pushIOC` and its checklist, HOSTNAME vs DOMAIN, merging decoded IOCs, and nicelist tags.
 - [Footguns & tripwires](https://github.com/Loupe-tools/Loupe/wiki/Footguns-and-tripwires): Build artefacts, regex safety, linear-time regular expressions on file text, renderer conventions and build determinism.
 - [Persistence keys](https://github.com/Loupe-tools/Loupe/wiki/Persistence-keys): Every `localStorage` key and IndexedDB store, who writes it and its shape.
+- [Writing docs](https://github.com/Loupe-tools/Loupe/wiki/Writing-docs): How to write a page a person can read: the rules, the shape to pick, and the limits the gate enforces.
 - [Adding things](https://github.com/Loupe-tools/Loupe/wiki/Adding-things): Recipes: a renderer, a YARA rule, a scratchpad operation, an export format, a theme, a vendored library, a security-relevant default.
