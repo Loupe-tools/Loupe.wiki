@@ -1,1 +1,59 @@
-Welcome to the Loupe wiki!
+Loupe's reference, one page per topic. [Loupe](https://github.com/Loupe-tools/Loupe#readme) is a file analyser that runs in the browser from a single HTML file: nothing is uploaded, and nothing is run.
+
+## Features
+
+What Loupe shows you, one format at a time.
+
+- [Supported formats](https://github.com/Loupe-tools/Loupe/wiki/Supported-formats): Every kind of file Loupe opens, by category, with its extensions.
+- [Cross-cutting analysis](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis): The verdict and what drives it, files inside files, damaged files, YARA, hashes, and the deobfuscation of encoded and scripted content.
+- [IOC extraction](https://github.com/Loupe-tools/Loupe/wiki/IOC-extraction): The indicators Loupe pulls out (URLs, addresses, hashes, paths, secrets), PowerShell and cmd.exe deobfuscation, and the pivots built from them.
+- [Documents & Office](https://github.com/Loupe-tools/Loupe/wiki/Documents-and-Office): Office macros and embedded objects, OOXML and Excel checks, PDF, email, OneNote and RTF.
+- [Windows and macOS formats](https://github.com/Loupe-tools/Loupe/wiki/Windows-and-macOS): LNK, HTA, MSI, ClickOnce and MSIX / APPX; AppleScript, property lists, DMG, PKG and `.app` bundles.
+- [Native binaries (PE / ELF / Mach-O)](https://github.com/Loupe-tools/Loupe/wiki/Native-binaries): The triage banner, headers, security features, capabilities and ATT&CK mapping, exports, overlays and strings of an executable.
+- [What a program carries](https://github.com/Loupe-tools/Loupe/wiki/What-a-program-carries): The files inside an executable (resources, overlays, installers, self-extractors, packed payloads), each analysed as a file.
+- [.NET, Python, AutoIt and Go programs](https://github.com/Loupe-tools/Loupe/wiki/Dotnet-Python-AutoIt-Go): .NET assemblies and bundles, Python packed into a program, compiled AutoIt scripts, and Go build info.
+- [Browser extensions and npm packages](https://github.com/Loupe-tools/Loupe/wiki/Browser-extensions-and-npm): CRX and XPI manifests, permissions and verdict; npm manifests, lifecycle hooks, dependencies and lockfiles.
+- [Crypto: X.509 and OpenPGP](https://github.com/Loupe-tools/Loupe/wiki/Certificates-and-OpenPGP): X.509 certificates, PKCS#12 containers and OpenPGP keys: what is parsed and what is flagged.
+- [Scripts, Java, web & images](https://github.com/Loupe-tools/Loupe/wiki/Scripts-Java-web-images): Script scanning, JAR and class files, Python bytecode, SVG, HTML phishing checks, images, QR codes and TIFF metadata.
+- [Archive drill-down](https://github.com/Loupe-tools/Loupe/wiki/Archives): Opening the entries of ZIP, CAB, RAR, 7-Zip and folders: what is unpacked, what is flagged, what stays locked.
+- [Timeline](https://github.com/Loupe-tools/Loupe/wiki/Timeline): The view logs and tables open in: the formats it reads, filters and the query language, detections, merged sources, pivots and enrichment.
+- [Scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Scratchpad): Working a script by hand: steps, hand edits, Auto, and the list of operations.
+- [User interface](https://github.com/Loupe-tools/Loupe/wiki/User-interface): Themes, settings, the workspace, navigation, the grid, keyboard shortcuts and the other parts of the page.
+- [Exports](https://github.com/Loupe-tools/Loupe/wiki/Exports): The Export menu, the Summary, the report as JSON, and the STIX and MISP mappings.
+- [MCP server for AI assistants](https://github.com/Loupe-tools/Loupe/wiki/MCP-server): `loupe-mcp.js`: the tools it gives an assistant and what it guarantees.
+
+## Security
+
+The threat model, the limits and the CSP. The policy itself (supported versions, verifying a download, reporting a vulnerability) is in [SECURITY.md](https://github.com/Loupe-tools/Loupe/blob/main/SECURITY.md).
+
+- [Threat model](https://github.com/Loupe-tools/Loupe/wiki/Threat-model): What Loupe guarantees and what it does not, untrusted text in exported reports, and the data kept in the browser.
+- [The MCP server (`dist/loupe-mcp.js`)](https://github.com/Loupe-tools/Loupe/wiki/MCP-server-security): The Node build as a surface of its own: file-system scope, isolation, fencing, prompt injection.
+- [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits): `PARSER_LIMITS` and `RENDER_LIMITS`: depth, size, time and entry caps, the watchdogs, the contents scan, the report, and the heap-budget gate.
+- [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits): The limits on the decompressors and on 7z, RAR 5 and cabinet reading, and how a damaged ZIP is read.
+- [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits): The limits on Java classes, .NET metadata, Python code, compiled AutoIt scripts, Go build info and the files an executable carries.
+- [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits): The budgets of the VBScript / VBA, JScript, PowerShell and cmd.exe evaluators.
+- [Full Content-Security-Policy](https://github.com/Loupe-tools/Loupe/wiki/Content-Security-Policy): Every directive of the page's CSP and what it is for.
+- [Security design decisions](https://github.com/Loupe-tools/Loupe/wiki/Security-design-decisions): The decisions behind Loupe's security posture, each with its rationale.
+
+## Development
+
+Building, testing and the contracts the code keeps.
+
+- [Footguns cheat-sheet](https://github.com/Loupe-tools/Loupe/wiki/Footguns-cheat-sheet): The rules to read before opening a PR, each enforced by a gate or paid for at run time.
+- [Building from source](https://github.com/Loupe-tools/Loupe/wiki/Building-from-source): `make.py` and its steps, the build's script hashes, determinism, and what CI and a release run.
+- [Testing](https://github.com/Loupe-tools/Loupe/wiki/Testing): The test layers, how to run each, and the test build.
+- [Architecture & signal chain](https://github.com/Loupe-tools/Loupe/wiki/Architecture): How a file travels from drop to sidebar, the UI design system, the render-epoch contract, drill-down and the sandbox helper.
+- [Workspace and scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad): The list of open files and how loads, merges and hidden views work; how the scratchpad is built.
+- [The contents scan](https://github.com/Loupe-tools/Loupe/wiki/Contents-scan): How the files inside a container are listed and analysed in the background, a Timeline's files among them.
+- [The report and the Summary](https://github.com/Loupe-tools/Loupe/wiki/Report-and-Summary): `LoupeReport`: one tree per analysed file, its schema and facts, and the Markdown Summary written from it.
+- [The Node build (MCP server)](https://github.com/Loupe-tools/Loupe/wiki/Node-build): `dist/loupe-mcp.js`: how the page's sources run under Node, its gates, its tools and the parity rule.
+- [Workers and the YARA cost model](https://github.com/Loupe-tools/Loupe/wiki/Workers-and-YARA): Where each YARA scan runs and what bounds it; how workers are spawned, kept alive and timed out.
+- [Encoded content and deobfuscation pipeline](https://github.com/Loupe-tools/Loupe/wiki/Encoded-content-pipeline): Recursive decoding, the JS string-array resolver, script finders, the decoded-payload YARA gate and the reassembled script.
+- [Script evaluators](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluators): The sandboxed VBScript / VBA, JScript, PowerShell and cmd.exe evaluators: what they run, what they emit, how they are bounded.
+- [Renderer contract](https://github.com/Loupe-tools/Loupe/wiki/Renderer-contract): What a renderer returns and may touch, click-to-highlight hooks, capability rolls, RowStore, the registry and synthetic file roots.
+- [Risk tier calibration](https://github.com/Loupe-tools/Loupe/wiki/Risk-tier-calibration): How the verdict is computed, how a lost analysis is said, the renderer's tier, and evidence groups.
+- [Risk tiers by format](https://github.com/Loupe-tools/Loupe/wiki/Risk-tiers-by-format): How PDFs, installers, Java archives, Python code, what an executable carries and compiled AutoIt scripts are rated.
+- [IOC conventions](https://github.com/Loupe-tools/Loupe/wiki/IOC-conventions): The IOC entry shape, `pushIOC` and its checklist, HOSTNAME vs DOMAIN, merging decoded IOCs, and nicelist tags.
+- [Footguns & tripwires](https://github.com/Loupe-tools/Loupe/wiki/Footguns-and-tripwires): Build artefacts, regex safety, linear-time regular expressions on file text, renderer conventions and build determinism.
+- [Persistence keys](https://github.com/Loupe-tools/Loupe/wiki/Persistence-keys): Every `localStorage` key and IndexedDB store, who writes it and its shape.
+- [Adding things](https://github.com/Loupe-tools/Loupe/wiki/Adding-things): Recipes: a renderer, a YARA rule, a scratchpad operation, an export format, a theme, a vendored library, a security-relevant default.
