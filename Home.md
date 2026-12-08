@@ -22,7 +22,8 @@ What Loupe shows you, one format at a time.
 - [Scripts, Java, web & images](https://github.com/Loupe-tools/Loupe/wiki/Scripts-Java-web-images): Script scanning, Python bytecode, SVG, HTML phishing checks, images, QR codes and TIFF metadata.
 - [Java archives and class files](https://github.com/Loupe-tools/Loupe/wiki/Java): What Loupe reads from a JAR or a class file, what its code is flagged for, and how it is rated.
 - [Archive drill-down](https://github.com/Loupe-tools/Loupe/wiki/Archives): ZIP, 7z, RAR, TAR, cabinets, disk images and folders: what is unpacked, what the listing flags, what stays locked, and how a damaged ZIP is read.
-- [Timeline](https://github.com/Loupe-tools/Loupe/wiki/Timeline): The view logs and tables open in: the formats it reads, filters and the query language, detections, merged sources, pivots and enrichment.
+- [Timeline](https://github.com/Loupe-tools/Loupe/wiki/Timeline): The view logs and tables open in: what opens as one, filters and the query language, detections, merged logs, pivots and exports.
+- [Timeline log formats](https://github.com/Loupe-tools/Loupe/wiki/Timeline-log-formats): The log formats a Timeline reads, and the columns each one gives.
 - [Scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Scratchpad): Working a script by hand: steps, hand edits, Auto, and the list of operations.
 - [User interface](https://github.com/Loupe-tools/Loupe/wiki/User-interface): Themes, settings, the workspace, navigation, the grid, keyboard shortcuts and the other parts of the page.
 - [Exports](https://github.com/Loupe-tools/Loupe/wiki/Exports): The Export menu, the Summary, the report as JSON, and the STIX and MISP mappings.

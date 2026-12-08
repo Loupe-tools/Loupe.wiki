@@ -41,7 +41,7 @@ The [verdict](https://github.com/Loupe-tools/Loupe/wiki/Glossary) is `low`, `med
 
 - Loupe identifies a file by its bytes. A sample named by its hash, or given the wrong extension, gets the same view, verdict, indicators and report as one with its proper name.
 - That holds for every binary and container format, and for emails, installers, scriptlets, shortcuts and AppleScript.
-- Three kinds have no telltale bytes and go by their name: CSV and TSV tables, JSON, and a browser extension packed as an unsigned ZIP.
+- A few kinds have no telltale bytes and go by their name: CSV and TSV tables, JSON, a browser extension packed as an unsigned ZIP, and a `.webloc` link.
 - A script or a web page under a `.csv` or `.log` name is analysed as what it is.
 - The formats are listed on [Supported formats](https://github.com/Loupe-tools/Loupe/wiki/Supported-formats).
 

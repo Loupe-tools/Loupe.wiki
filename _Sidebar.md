@@ -21,6 +21,7 @@
 - [Java archives and class files](https://github.com/Loupe-tools/Loupe/wiki/Java)
 - [Archive drill-down](https://github.com/Loupe-tools/Loupe/wiki/Archives)
 - [Timeline](https://github.com/Loupe-tools/Loupe/wiki/Timeline)
+- [Timeline log formats](https://github.com/Loupe-tools/Loupe/wiki/Timeline-log-formats)
 - [Scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Scratchpad)
 - [User interface](https://github.com/Loupe-tools/Loupe/wiki/User-interface)
 - [Exports](https://github.com/Loupe-tools/Loupe/wiki/Exports)
