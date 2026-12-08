@@ -1,6 +1,6 @@
 [Loupe wiki](https://github.com/Loupe-tools/Loupe/wiki) › [Security](https://github.com/Loupe-tools/Loupe/wiki#security)
 
-Parser Limits, in 5 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · **Limits on what is read from programs** · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
+Parser Limits, in 6 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · **Limits on what is read from programs** · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
 
 A hostile program claims billions of items, unpacks to gigabytes, or puts decoys in front of its real code. These limits bound Loupe's readers of Java archives, of .NET, Python, AutoIt and Go programs, of the files a program carries, and of which wrapper it is.
 

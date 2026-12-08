@@ -35,6 +35,7 @@
 - [Limits of the contents scan, the report and the tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits)
 - [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits)
 - [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits)
+- [Limits of the readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits)
 - [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
 - [Full Content-Security-Policy](https://github.com/Loupe-tools/Loupe/wiki/Content-Security-Policy)
 - [Security design decisions](https://github.com/Loupe-tools/Loupe/wiki/Security-design-decisions)

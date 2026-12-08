@@ -1,6 +1,6 @@
 [Loupe wiki](https://github.com/Loupe-tools/Loupe/wiki) › [Security](https://github.com/Loupe-tools/Loupe/wiki#security)
 
-Parser Limits, in 5 pages: **Parser limits** · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
+Parser Limits, in 6 pages: **Parser limits** · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
 
 A hostile file tries to exhaust whatever opens it, with size, nesting, or work that never ends. This page holds the limits every file is under.
 
@@ -63,6 +63,8 @@ The verdict, the Summary and the report carry every **Analysis incomplete** row.
 - Parts and objects that unpack to the size their header declares are read first. The others are tried after them, so they cannot use up these limits.
 - Every read counts against `PARTS_READ_MS`, whatever it gives. A file that runs it out costs a reader that trusts the header about as long.
 - A note says how many text parts were not given to YARA, whatever kept them out, and names the objects not read, with the reason.
+
+- The `.ppt`, binary property list, e-mail and `.reg` readers have [counts of their own](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits).
 
 ## File size by format
 
