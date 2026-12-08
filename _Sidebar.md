@@ -43,6 +43,7 @@
 
 - [Footguns cheat-sheet](https://github.com/Loupe-tools/Loupe/wiki/Footguns-cheat-sheet)
 - [Building from source](https://github.com/Loupe-tools/Loupe/wiki/Building-from-source)
+- [Gates and build steps](https://github.com/Loupe-tools/Loupe/wiki/Gates)
 - [Testing](https://github.com/Loupe-tools/Loupe/wiki/Testing)
 - [Architecture & signal chain](https://github.com/Loupe-tools/Loupe/wiki/Architecture)
 - [Workspace and scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad)
