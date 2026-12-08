@@ -68,7 +68,7 @@ Bytes Loupe does not cut into files:
 - The inside of an archive's own records, and of a signature Loupe reads.
 - The inside of a listed file: it is analysed as one file from its first byte.
 
-These bytes are not skipped. The [YARA rules and the decoders](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis) that run over the whole program still read them.
+These bytes are not skipped. The [YARA rules](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis) and the [decoders](https://github.com/Loupe-tools/Loupe/wiki/Deobfuscation) that run over the whole program still read them.
 
 **What is not listed is said.** The card has a **Not listed, and why** table, and the report has the same. Zeros inside the program are skipped without a row.
 

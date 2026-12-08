@@ -6,17 +6,22 @@ What Loupe shows you, one format at a time.
 
 - [Glossary](https://github.com/Loupe-tools/Loupe/wiki/Glossary): The words this wiki uses, each in one sentence.
 - [Supported formats](https://github.com/Loupe-tools/Loupe/wiki/Supported-formats): Every kind of file Loupe opens, by category, with its extensions.
-- [Cross-cutting analysis](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis): The verdict and what drives it, files inside files, damaged files, YARA, hashes, and the deobfuscation of encoded and scripted content.
-- [IOC extraction](https://github.com/Loupe-tools/Loupe/wiki/IOC-extraction): The indicators Loupe pulls out (URLs, addresses, hashes, paths, secrets), PowerShell and cmd.exe deobfuscation, and the pivots built from them.
-- [Documents & Office](https://github.com/Loupe-tools/Loupe/wiki/Documents-and-Office): Office macros and embedded objects, OOXML and Excel checks, PDF, email, OneNote and RTF.
-- [Windows and macOS formats](https://github.com/Loupe-tools/Loupe/wiki/Windows-and-macOS): LNK, HTA, MSI, ClickOnce and MSIX / APPX; AppleScript, property lists, DMG, PKG and `.app` bundles.
+- [Cross-cutting analysis](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis): What Loupe does with any file: the verdict and what drives it, files inside files, damaged files, YARA and hashes.
+- [Deobfuscation](https://github.com/Loupe-tools/Loupe/wiki/Deobfuscation): How encoded content is decoded layer by layer, and how a script's hidden strings are worked out without running it.
+- [IOC extraction](https://github.com/Loupe-tools/Loupe/wiki/IOC-extraction): The indicators Loupe pulls out (URLs, addresses, hashes, paths, secrets), how disguised ones are uncovered, and how to use the list.
+- [Documents & Office](https://github.com/Loupe-tools/Loupe/wiki/Documents-and-Office): Office macros and embedded objects, Word, Excel and PowerPoint checks, OneNote and RTF.
+- [PDF](https://github.com/Loupe-tools/Loupe/wiki/PDF): What Loupe checks in a PDF: actions, JavaScript, attachments, and how each is rated.
+- [Email](https://github.com/Loupe-tools/Loupe/wiki/Email): What Loupe checks in an `.eml` or `.msg` message: the sender, the authentication results, the body and the attachments.
+- [Windows and macOS formats](https://github.com/Loupe-tools/Loupe/wiki/Windows-and-macOS): Shortcuts, HTA, and Windows settings and link files; AppleScript, property lists, DMG, PKG and `.app` bundles.
+- [Windows installers and packages](https://github.com/Loupe-tools/Loupe/wiki/Windows-installers): MSI installers, ClickOnce, and MSIX / APPX packages: what Loupe shows and how it rates them.
 - [Native binaries (PE / ELF / Mach-O)](https://github.com/Loupe-tools/Loupe/wiki/Native-binaries): The triage banner, headers, security features, capabilities and ATT&CK mapping, exports, overlays and strings of an executable.
 - [What a program carries](https://github.com/Loupe-tools/Loupe/wiki/What-a-program-carries): The files inside an executable (resources, overlays, installers, self-extractors, packed payloads), each analysed as a file.
 - [.NET, Python, AutoIt and Go programs](https://github.com/Loupe-tools/Loupe/wiki/Dotnet-Python-AutoIt-Go): .NET assemblies and bundles, Python packed into a program, compiled AutoIt scripts, and Go build info.
 - [Browser extensions and npm packages](https://github.com/Loupe-tools/Loupe/wiki/Browser-extensions-and-npm): CRX and XPI manifests, permissions and verdict; npm manifests, lifecycle hooks, dependencies and lockfiles.
 - [Crypto: X.509 and OpenPGP](https://github.com/Loupe-tools/Loupe/wiki/Certificates-and-OpenPGP): X.509 certificates, PKCS#12 containers and OpenPGP keys: what is parsed and what is flagged.
-- [Scripts, Java, web & images](https://github.com/Loupe-tools/Loupe/wiki/Scripts-Java-web-images): Script scanning, JAR and class files, Python bytecode, SVG, HTML phishing checks, images, QR codes and TIFF metadata.
-- [Archive drill-down](https://github.com/Loupe-tools/Loupe/wiki/Archives): Opening the entries of ZIP, CAB, RAR, 7-Zip and folders: what is unpacked, what is flagged, what stays locked.
+- [Scripts, Java, web & images](https://github.com/Loupe-tools/Loupe/wiki/Scripts-Java-web-images): Script scanning, Python bytecode, SVG, HTML phishing checks, images, QR codes and TIFF metadata.
+- [Java archives and class files](https://github.com/Loupe-tools/Loupe/wiki/Java): What Loupe reads from a JAR or a class file, what its code is flagged for, and how it is rated.
+- [Archive drill-down](https://github.com/Loupe-tools/Loupe/wiki/Archives): ZIP, 7z, RAR, TAR, cabinets, disk images and folders: what is unpacked, what the listing flags, what stays locked, and how a damaged ZIP is read.
 - [Timeline](https://github.com/Loupe-tools/Loupe/wiki/Timeline): The view logs and tables open in: the formats it reads, filters and the query language, detections, merged sources, pivots and enrichment.
 - [Scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Scratchpad): Working a script by hand: steps, hand edits, Auto, and the list of operations.
 - [User interface](https://github.com/Loupe-tools/Loupe/wiki/User-interface): Themes, settings, the workspace, navigation, the grid, keyboard shortcuts and the other parts of the page.
