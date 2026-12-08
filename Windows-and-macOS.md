@@ -153,6 +153,6 @@ A `.webloc` link shows its target. A `file:` target is `high`; a raw IP address,
 
 ## Limits
 
-The background analysis of the files inside a PKG has [limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits). A file past one says "not analysed": open it to analyse it.
+The background analysis of the files inside a PKG has [limits](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#contents-scan). A file past one says "not analysed": open it to analyse it.
 
 <sub>Source: [`wiki/features/windows-and-macos.md`](https://github.com/Loupe-tools/Loupe/blob/main/wiki/features/windows-and-macos.md)</sub>

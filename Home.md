@@ -35,7 +35,8 @@ The threat model, the limits and the CSP. The policy itself (supported versions,
 
 - [Threat model](https://github.com/Loupe-tools/Loupe/wiki/Threat-model): What Loupe guarantees and what it does not, untrusted text in exported reports, and the data kept in the browser.
 - [The MCP server (`dist/loupe-mcp.js`)](https://github.com/Loupe-tools/Loupe/wiki/MCP-server-security): The Node build as a surface of its own: file-system scope, isolation, fencing, prompt injection.
-- [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits): `PARSER_LIMITS` and `RENDER_LIMITS`: depth, size, time and entry caps, the watchdogs, the contents scan, the report, and the heap-budget gate.
+- [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits): The limits every file is under: depth, sizes, counts and time, what is shown, and the heap-budget gate.
+- [Limits of the contents scan, the report and the tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits): The limits of the contents scan, the report, the scratchpad and the MCP server.
 - [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits): The limits on the decompressors and on 7z, RAR 5 and cabinet reading, and how a damaged ZIP is read.
 - [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits): The limits on Java classes, .NET metadata, Python code, compiled AutoIt scripts, Go build info and the files an executable carries.
 - [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits): The budgets of the VBScript / VBA, JScript, PowerShell and cmd.exe evaluators.

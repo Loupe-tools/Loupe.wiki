@@ -67,6 +67,6 @@ Much of a PDF is stored compressed, where a rule cannot match it. YARA scans the
 
 ## Limits
 
-Loupe caps the size of a PDF it opens, the object-stream text it hands to YARA, and the number and size of the attachments it analyses in the background: see [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits).
+Loupe caps the size of a PDF it opens, the object-stream text it hands to YARA, and the number and size of the attachments it analyses in the background: see [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) and the [contents scan's limits](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#contents-scan).
 
 <sub>Source: [`wiki/features/pdf.md`](https://github.com/Loupe-tools/Loupe/blob/main/wiki/features/pdf.md)</sub>

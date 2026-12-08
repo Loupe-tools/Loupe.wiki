@@ -1,6 +1,6 @@
 [Loupe wiki](https://github.com/Loupe-tools/Loupe/wiki) › [Security](https://github.com/Loupe-tools/Loupe/wiki#security)
 
-Parser Limits, in 4 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · **Archive and codec limits** · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
+Parser Limits, in 5 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · **Archive and codec limits** · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
 
 A hostile archive tries to exhaust whatever opens it: kilobytes that unpack to gigabytes, a file list that never ends, data that takes minutes to decode. These limits bound Loupe's decoders and its readers of 7z, RAR 5, cabinet and damaged ZIP archives.
 
@@ -15,7 +15,7 @@ flowchart TD
 
 Every stage has a cap. When one is reached, reading stops and Loupe says what was not read. The files that came out go to the contents scan.
 
-Constants are in `PARSER_LIMITS` (`src/constants.js`) unless a file is named. The limits every archive shares (`MAX_ENTRIES`, `MAX_UNCOMPRESSED`, the archive budget, the contents scan) are on [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits).
+Constants are in `PARSER_LIMITS` (`src/constants.js`) unless a file is named. The limits every archive shares (`MAX_ENTRIES`, `MAX_UNCOMPRESSED`, the archive budget) are on [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits), and the contents scan's on [its page](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#contents-scan).
 
 ## What happens at a limit
 

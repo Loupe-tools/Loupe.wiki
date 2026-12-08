@@ -67,6 +67,6 @@ Problems are counted by kind, as for [programs](https://github.com/Loupe-tools/L
 
 ## Limits
 
-The background analysis of the files inside an MSI or an app package has [limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits). A file past one says "not analysed": open it to analyse it.
+The background analysis of the files inside an MSI or an app package has [limits](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#contents-scan). A file past one says "not analysed": open it to analyse it.
 
 <sub>Source: [`wiki/features/windows-installers.md`](https://github.com/Loupe-tools/Loupe/blob/main/wiki/features/windows-installers.md)</sub>

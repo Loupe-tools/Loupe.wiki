@@ -24,7 +24,7 @@ flowchart LR
 - **The program is rated at least as high as its worst file inside.** Its imports, overlay and signature are still checked as on [Native binaries](https://github.com/Loupe-tools/Loupe/wiki/Native-binaries).
 - **The facts are in the cards and in the report.**
 - **What could not be read is said** as analysis incomplete: the program is never left looking clean.
-- **Limits apply.** At one, the findings say what was read only in part (`info`): see [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits).
+- **Limits apply.** At most of them the findings say what was read only in part (`info`); a few stop the reading and make the file `medium`: see [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits).
 - **Other files in a program** (resources, overlay, gaps) are on [What a program carries](https://github.com/Loupe-tools/Loupe/wiki/What-a-program-carries).
 
 ## .NET programs

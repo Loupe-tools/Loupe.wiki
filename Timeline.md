@@ -149,7 +149,7 @@ An event ID carries a plain-English summary and its ATT&CK techniques in the gri
 ## Limits
 
 - A Timeline shows at most a million rows.
-- A merge takes a limited number of files, and the background analysis skips a file over the contents scan's size limit: see [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits).
+- A merge takes a limited number of files, and the background analysis skips a file over the contents scan's size limit: see [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) and the [contents scan's limits](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#contents-scan).
 - The Summary lists a skipped file as not analysed.
 
 <sub>Source: [`wiki/features/timeline.md`](https://github.com/Loupe-tools/Loupe/blob/main/wiki/features/timeline.md)</sub>

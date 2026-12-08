@@ -161,6 +161,6 @@ What these resolve is on [Deobfuscation](https://github.com/Loupe-tools/Loupe/wi
 
 - **Regular expressions** go through the same guard as the Timeline's. A pattern with a repeated group that repeats is refused, not run on hostile text.
 - **A very long output** shows only its start, read-only. Steps, **Copy**, **Download** and **Open in analyser** still use all of it; take a slice to edit by hand.
-- **A step that would produce too much** fails instead: see the Scratchpad row of [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits).
+- **A step that would produce too much** fails instead: see the [scratchpad's limits](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#scratchpad).
 
 <sub>Source: [`wiki/features/scratchpad.md`](https://github.com/Loupe-tools/Loupe/blob/main/wiki/features/scratchpad.md)</sub>

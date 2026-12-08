@@ -83,7 +83,7 @@ A file that is not analysed never looks clean. Its row says "not analysed" and w
 |---|---|
 | Is damaged and will not come out, or its analysis failed | Analysis incomplete, at medium |
 | Is encrypted, packed in a way Loupe does not unpack, or took too long | Analysis incomplete, as a note |
-| Is too large, nested too deep, or past another of the scan's [limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) | Nothing more. Open the file to analyse it. |
+| Is too large, nested too deep, or past another of the scan's [limits](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#contents-scan) | Nothing more. Open the file to analyse it. |
 | Is the program an MSI or a PKG installs | Nothing more. It is listed, not analysed file by file. |
 | Has the same bytes as a file it is inside | Nothing more. It is not analysed again. |
 

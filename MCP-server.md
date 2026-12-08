@@ -39,7 +39,7 @@ The assistant reads the overview first and pulls only what it needs.
 
 6. **Ask**, for example: *"Is /home/me/samples/invoice.eml malicious? What should we block?"*
 
-The `--permission` and `--allow-…` arguments are optional, and need Node 22.13 or newer. With them, Node itself refuses to read anywhere else, to write, or to start a process.
+The `--permission` and `--allow-…` arguments are optional, and need Node 22.13 or newer. With them, Node itself refuses to write, to start a process, and to read outside those folders. Node does follow a link that leads out of a folder; the server's own check refuses that ([details](https://github.com/Loupe-tools/Loupe/wiki/MCP-server-security)).
 
 ## The tools
 
