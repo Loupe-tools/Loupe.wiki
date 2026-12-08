@@ -53,14 +53,17 @@ Building, testing and the contracts the code keeps.
 - [Architecture & signal chain](https://github.com/Loupe-tools/Loupe/wiki/Architecture): How a file travels from drop to sidebar, the UI design system, the render-epoch contract, drill-down and the sandbox helper.
 - [Workspace and scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad): The list of open files and how loads, merges and hidden views work; how the scratchpad is built.
 - [The contents scan](https://github.com/Loupe-tools/Loupe/wiki/Contents-scan): How the files inside a container are listed and analysed in the background, a Timeline's files among them.
-- [The report and the Summary](https://github.com/Loupe-tools/Loupe/wiki/Report-and-Summary): `LoupeReport`: one tree per analysed file, its schema and facts, and the Markdown Summary written from it.
+- [The report and the Summary](https://github.com/Loupe-tools/Loupe/wiki/Report-and-Summary): `LoupeReport`: one tree per analysed file, the shape of a node, the rules it keeps, and the Markdown Summary written from it.
+- [Report facts](https://github.com/Loupe-tools/Loupe/wiki/Report-facts): What a renderer leaves on its findings for the report, and how to add a format's facts.
 - [The Node build (MCP server)](https://github.com/Loupe-tools/Loupe/wiki/Node-build): `dist/loupe-mcp.js`: how the page's sources run under Node, its gates, its tools and the parity rule.
 - [Workers and the YARA cost model](https://github.com/Loupe-tools/Loupe/wiki/Workers-and-YARA): Where each YARA scan runs and what bounds it; how workers are spawned, kept alive and timed out.
 - [Encoded content and deobfuscation pipeline](https://github.com/Loupe-tools/Loupe/wiki/Encoded-content-pipeline): Recursive decoding, the JS string-array resolver, script finders, the decoded-payload YARA gate and the reassembled script.
 - [Script evaluators](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluators): The sandboxed VBScript / VBA, JScript, PowerShell and cmd.exe evaluators: what they run, what they emit, how they are bounded.
-- [Renderer contract](https://github.com/Loupe-tools/Loupe/wiki/Renderer-contract): What a renderer returns and may touch, click-to-highlight hooks, capability rolls, RowStore, the registry and synthetic file roots.
+- [Renderer contract](https://github.com/Loupe-tools/Loupe/wiki/Renderer-contract): What a renderer is, the five rules it keeps, its optional hooks, capability rolls and the registry.
+- [RowStore and synthetic file roots](https://github.com/Loupe-tools/Loupe/wiki/RowStore-and-folder-roots): The contract of the row container behind large tables, and of a dropped folder opened as one container.
 - [Risk tier calibration](https://github.com/Loupe-tools/Loupe/wiki/Risk-tier-calibration): How the verdict is computed, how a lost analysis is said, the renderer's tier, and evidence groups.
-- [Risk tiers by format](https://github.com/Loupe-tools/Loupe/wiki/Risk-tiers-by-format): How PDFs, installers, Java archives, Python code, what an executable carries and compiled AutoIt scripts are rated.
+- [Risk tiers by format](https://github.com/Loupe-tools/Loupe/wiki/Risk-tiers-by-format): The rating rules PDFs, installers and Java archives follow, and why.
+- [Program readers](https://github.com/Loupe-tools/Loupe/wiki/Program-readers): The rules of the readers of what a program carries: .NET, Python, compiled AutoIt, and the files inside an executable.
 - [IOC conventions](https://github.com/Loupe-tools/Loupe/wiki/IOC-conventions): The IOC entry shape, `pushIOC` and its checklist, HOSTNAME vs DOMAIN, merging decoded IOCs, and nicelist tags.
 - [Footguns & tripwires](https://github.com/Loupe-tools/Loupe/wiki/Footguns-and-tripwires): Build artefacts, regex safety, linear-time regular expressions on file text, renderer conventions and build determinism.
 - [Persistence keys](https://github.com/Loupe-tools/Loupe/wiki/Persistence-keys): Every `localStorage` key and IndexedDB store, who writes it and its shape.
