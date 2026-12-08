@@ -1,6 +1,44 @@
 [Loupe wiki](https://github.com/Loupe-tools/Loupe/wiki) › [Development](https://github.com/Loupe-tools/Loupe/wiki#development)
 
-How a file travels from the drop to the sidebar, and the contracts a change to that path must keep. A renderer is the class that reads one format and builds its view; its own rules are in the [Renderer contract](https://github.com/Loupe-tools/Loupe/wiki/Renderer-contract).
+The parts of Loupe on one map, how a file travels from the drop to the sidebar, and the contracts a change to that path must keep. A renderer is the class that reads one format and builds its view; its own rules are in the [Renderer contract](https://github.com/Loupe-tools/Loupe/wiki/Renderer-contract).
+
+## The parts
+
+What takes a file in, what analyses it, and where the result goes. Each analysis adds to one object, the file's findings; the verdict, the sidebar, the report and the exports read it.
+
+```mermaid
+flowchart TD
+    file["A file arrives:<br/>drop, picker<br/>or paste"] --> load["Load one file<br/>App._loadFile"]
+    scratch["Scratchpad"] -. "a step's output" .-> load
+    load -- "a log or a table" --> timeline["Timeline view"]
+    load -- "anything else" --> renderer["Detect the<br/>format, run<br/>its renderer"]
+    renderer --> passes["Indicators,<br/>decoders,<br/>YARA"]
+    renderer -- "files inside" --> scan["Contents scan"]
+    timeline -- "its files" --> scan
+    renderer --> findings["Findings and<br/>the verdict"]
+    passes --> findings
+    scan --> findings
+    findings --> sidebar["Sidebar, or a<br/>strip above<br/>the Timeline"]
+    findings --> report["Report:<br/>the Summary,<br/>MCP server"]
+    findings --> exports["IOC lists,<br/>STIX, MISP"]
+```
+
+The [signal chain](#signal-chain-ingress--render--sidebar) below follows the path from the drop to the contents scan step by step, with the code of each step. The other parts:
+
+| Part | Code | Detail |
+|---|---|---|
+| Scratchpad | `src/app/app-scratchpad.js` | [Scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad#scratchpad) |
+| Findings and the verdict | `app.findings`, `src/verdict.js` | [Risk tier calibration](https://github.com/Loupe-tools/Loupe/wiki/Risk-tier-calibration) |
+| Report and Summary | `src/report-model.js`, `src/report-markdown.js` | [The report and the Summary](https://github.com/Loupe-tools/Loupe/wiki/Report-and-Summary) |
+| MCP server | `src/node/` | [The Node build](https://github.com/Loupe-tools/Loupe/wiki/Node-build) |
+| IOC lists, STIX, MISP | `src/app/app-ui.js` | [Exports](https://github.com/Loupe-tools/Loupe/wiki/Exports) |
+
+What the map leaves out:
+
+- The workspace: the list of open files, and which one is shown ([Workspace](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad#workspace)).
+- Workers run YARA, the decoders, large sweeps and hashes, and Timeline parsing ([Worker subsystem](https://github.com/Loupe-tools/Loupe/wiki/Workers-and-YARA#worker-subsystem)).
+- Saved settings: the `localStorage` keys ([Persistence keys](https://github.com/Loupe-tools/Loupe/wiki/Persistence-keys)).
+- The MCP server's way in: it reads a file from disk and runs the same analysis under Node, without a page.
 
 ## Signal chain (ingress → render → sidebar)
 

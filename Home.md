@@ -51,7 +51,7 @@ Building, testing and the contracts the code keeps.
 - [Building from source](https://github.com/Loupe-tools/Loupe/wiki/Building-from-source): The commands, how the page is assembled, why the build is reproducible, and what CI, a release and the Wiki tab run.
 - [Gates and build steps](https://github.com/Loupe-tools/Loupe/wiki/Gates): The 31 steps of `python make.py`, what each one checks, and how to run one alone.
 - [Testing](https://github.com/Loupe-tools/Loupe/wiki/Testing): The test layers, what each proves, how to run it, and how recorded files are re-recorded.
-- [Architecture & signal chain](https://github.com/Loupe-tools/Loupe/wiki/Architecture): How a file travels from drop to sidebar, the UI design system, the render-epoch contract, drill-down and the sandbox helper.
+- [Architecture & signal chain](https://github.com/Loupe-tools/Loupe/wiki/Architecture): The parts of Loupe on one map, how a file travels from drop to sidebar, the UI design system, the render-epoch contract, drill-down and the sandbox helper.
 - [Workspace and scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad): The list of open files and the rules of loads, merges and hidden views; how the scratchpad is built and the rules its steps keep.
 - [The contents scan](https://github.com/Loupe-tools/Loupe/wiki/Contents-scan): How a container lists its files, how each is analysed in the background, and the rules a new container keeps.
 - [The report and the Summary](https://github.com/Loupe-tools/Loupe/wiki/Report-and-Summary): `LoupeReport`: one tree per analysed file, the shape of a node, the rules it keeps, and the Markdown Summary written from it.
