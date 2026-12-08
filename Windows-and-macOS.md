@@ -16,6 +16,7 @@ MSI, ClickOnce, MSIX, APPX and App Installer files are on [Windows installers an
 - **Where it was made**: timestamps, and the name and MAC address of the computer that created it.
 - **The rest of the file**: the shell item chain and the extra data blocks.
 - Every path, the arguments, the computer name and the MAC address are [indicators](https://github.com/Loupe-tools/Loupe/wiki/Glossary) of their own.
+- The environment-variable paths of the extra data blocks (`%SystemRoot%\…`) are facts, as the shortcut wrote them.
 
 | What is found | Rating |
 |---|---|
@@ -116,7 +117,7 @@ XML and binary property lists open as an expandable tree, **🌳 Property Tree**
 
 ### Disk images (DMG)
 
-Loupe reads the image's header and partition table. It does not unpack the file system, so there is no file list and nothing to open.
+Loupe reads the image's header and partition table. It does not unpack the file system (HFS+, APFS), so there is no file list and nothing to open, and the analysis says so.
 
 | What is found | Rating |
 |---|---|
