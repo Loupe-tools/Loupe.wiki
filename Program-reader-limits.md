@@ -7,6 +7,7 @@ A hostile program claims billions of items, unpacks to gigabytes, or puts decoys
 - What each reader shows: [Java archives and class files](https://github.com/Loupe-tools/Loupe/wiki/Java), [.NET, Python, AutoIt and Go programs](https://github.com/Loupe-tools/Loupe/wiki/Dotnet-Python-AutoIt-Go).
 - Constants are in `PARSER_LIMITS` (`src/constants.js`) unless a file is named.
 - The limits of the contents scan (`INNER_*`) are on [their page](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits#contents-scan), and the archive budget is on [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits).
+- The payloads of NSIS installers and 7-Zip self-extractors are on [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits#nsis-installers).
 
 ## What the readers keep to
 
