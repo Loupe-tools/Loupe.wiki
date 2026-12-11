@@ -55,6 +55,7 @@ Building, testing and the contracts the code keeps.
 - [Architecture & signal chain](https://github.com/Loupe-tools/Loupe/wiki/Architecture): The parts of Loupe on one map, how a file travels from drop to sidebar, the UI design system, the render-epoch contract, drill-down and the sandbox helper.
 - [Workspace and scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad): The list of open files and the rules of loads, merges and hidden views; how the scratchpad is built and the rules its steps keep.
 - [The contents scan](https://github.com/Loupe-tools/Loupe/wiki/Contents-scan): How a container lists its files, how each is analysed in the background, and the rules a new container keeps.
+- [The contents scan's order](https://github.com/Loupe-tools/Loupe/wiki/Contents-scan-order): What the scan reads first, and how a container's files wait for their turn.
 - [The report and the Summary](https://github.com/Loupe-tools/Loupe/wiki/Report-and-Summary): `LoupeReport`: one tree per analysed file, the shape of a node, the rules it keeps, and the Markdown Summary written from it.
 - [Report facts](https://github.com/Loupe-tools/Loupe/wiki/Report-facts): What a renderer leaves on its findings for the report, and how to add a format's facts.
 - [The Node build (MCP server)](https://github.com/Loupe-tools/Loupe/wiki/Node-build): `dist/loupe-mcp.js`: how the page's sources run under Node, the files of `src/node/`, the parity rule, and how to add a tool.

@@ -49,6 +49,7 @@
 - [Architecture & signal chain](https://github.com/Loupe-tools/Loupe/wiki/Architecture)
 - [Workspace and scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Workspace-and-scratchpad)
 - [The contents scan](https://github.com/Loupe-tools/Loupe/wiki/Contents-scan)
+- [The contents scan's order](https://github.com/Loupe-tools/Loupe/wiki/Contents-scan-order)
 - [The report and the Summary](https://github.com/Loupe-tools/Loupe/wiki/Report-and-Summary)
 - [Report facts](https://github.com/Loupe-tools/Loupe/wiki/Report-facts)
 - [The Node build (MCP server)](https://github.com/Loupe-tools/Loupe/wiki/Node-build)
