@@ -1,6 +1,6 @@
 [Loupe wiki](https://github.com/Loupe-tools/Loupe/wiki) › [Security](https://github.com/Loupe-tools/Loupe/wiki#security)
 
-Parser Limits, in 6 pages: **Parser limits** · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
+Parser Limits, in 7 pages: **Parser limits** · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Installer limits](https://github.com/Loupe-tools/Loupe/wiki/Installer-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
 
 A hostile file tries to exhaust whatever opens it, with size, nesting, or work that never ends. This page holds the limits every file is under.
 

@@ -1,6 +1,6 @@
 [Loupe wiki](https://github.com/Loupe-tools/Loupe/wiki) › [Security](https://github.com/Loupe-tools/Loupe/wiki#security)
 
-Parser Limits, in 6 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · **Contents scan, report and tools** · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
+Parser Limits, in 7 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · **Contents scan, report and tools** · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Installer limits](https://github.com/Loupe-tools/Loupe/wiki/Installer-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · [Script evaluator limits](https://github.com/Loupe-tools/Loupe/wiki/Script-evaluator-limits)
 
 The contents scan, the report, the scratchpad and the MCP server each work under limits of their own. [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) holds the limits every file is under, and says what a file shows when it reaches one.
 

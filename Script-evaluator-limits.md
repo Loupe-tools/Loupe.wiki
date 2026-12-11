@@ -1,6 +1,6 @@
 [Loupe wiki](https://github.com/Loupe-tools/Loupe/wiki) › [Security](https://github.com/Loupe-tools/Loupe/wiki#security)
 
-Parser Limits, in 6 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · **Script evaluator limits**
+Parser Limits, in 7 pages: [Parser limits](https://github.com/Loupe-tools/Loupe/wiki/Parser-limits) · [Contents scan, report and tools](https://github.com/Loupe-tools/Loupe/wiki/Scan-and-tool-limits) · [Archive and codec limits](https://github.com/Loupe-tools/Loupe/wiki/Archive-and-codec-limits) · [Installer limits](https://github.com/Loupe-tools/Loupe/wiki/Installer-limits) · [Limits on what is read from programs](https://github.com/Loupe-tools/Loupe/wiki/Program-reader-limits) · [Readers on the page's thread](https://github.com/Loupe-tools/Loupe/wiki/Page-thread-reader-limits) · **Script evaluator limits**
 
 Loupe works out what an obfuscated script builds by evaluating its expressions in a small interpreter of its own. It never runs the script. This covers VBScript, VBA, JScript and other JavaScript, PowerShell and batch files.
 

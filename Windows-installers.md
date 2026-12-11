@@ -3,7 +3,7 @@
 The files that install software on Windows: Windows Installer packages (MSI), ClickOnce manifests, and MSIX, APPX and App Installer files. For each one: what Loupe shows, what it flags and how it rates it.
 
 - Shortcuts, HTML Applications and settings files are on [Windows and macOS formats](https://github.com/Loupe-tools/Loupe/wiki/Windows-and-macOS), programs on [Native binaries](https://github.com/Loupe-tools/Loupe/wiki/Native-binaries).
-- Installers that are programs, such as NSIS, are on [What a program carries](https://github.com/Loupe-tools/Loupe/wiki/What-a-program-carries).
+- Installers that are programs, such as NSIS and Inno Setup, are on [What a program carries](https://github.com/Loupe-tools/Loupe/wiki/What-a-program-carries).
 - A rating below is what the format's analyser and its [YARA rules](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis#yara-rules) give. A decoded payload or a file inside can raise the [verdict](https://github.com/Loupe-tools/Loupe/wiki/Cross-cutting-analysis#how-a-verdict-comes-about) further.
 
 ## Windows Installer (MSI)
