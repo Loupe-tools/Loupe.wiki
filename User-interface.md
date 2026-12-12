@@ -146,4 +146,6 @@ A shortcut of one key, such as `S` or `,`, works when the cursor is not in a tex
 | Arrow keys | In the **Workspace** menu: move through the tiles |
 | `Ctrl+F` | In a row's drawer: go to **Search in row…** |
 
+The [scratchpad](https://github.com/Loupe-tools/Loupe/wiki/Scratchpad#undo-and-keys) has keys of its own; `S` does nothing there.
+
 <sub>Source: [`wiki/features/user-interface.md`](https://github.com/Loupe-tools/Loupe/blob/main/wiki/features/user-interface.md)</sub>
